@@ -57,6 +57,7 @@ export function TopicDetailPanel({
   const [copiedIdx, setCopiedIdx] = useState<number | null>(null);
   const [openAnswers, setOpenAnswers] = useState<Record<number, boolean>>({});
   const [reviewMsg, setReviewMsg] = useState('');
+  const [reloadSeq, setReloadSeq] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -85,7 +86,7 @@ export function TopicDetailPanel({
     return () => {
       active = false;
     };
-  }, [slug]);
+  }, [slug, reloadSeq]);
 
   async function handleToggleSubtopic(key: string) {
     if (!topic) return;
@@ -251,7 +252,16 @@ export function TopicDetailPanel({
             <div className="text-xs text-neon animate-pulse">&gt; Fetching syllabus telemetry...</div>
           )}
           {error && (
-            <div className="p-3 border border-danger/60 bg-danger/10 text-danger text-xs">[ERR] {error}</div>
+            <div className="p-3 border border-danger/60 bg-danger/10 text-danger text-xs flex flex-wrap items-center justify-between gap-2">
+              <span>[ERR] {error}</span>
+              <button
+                type="button"
+                onClick={() => setReloadSeq((n) => n + 1)}
+                className="px-2.5 py-1 bg-void border border-danger text-danger hover:bg-danger hover:text-void text-[10px] font-bold"
+              >
+                RETRY
+              </button>
+            </div>
           )}
 
           {topic && !loading && (

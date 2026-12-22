@@ -50,7 +50,15 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
     headers['Authorization'] = `Bearer ${token}`;
   }
 
-  const res = await fetch(`${API_BASE}${path}`, { ...init, headers });
+  let res: Response;
+  try {
+    res = await fetch(`${API_BASE}${path}`, { ...init, headers });
+  } catch {
+    throw new ApiError(
+      0,
+      `Cannot reach DevPath API (${API_BASE}${path}). Verify the FastAPI backend is running on http://127.0.0.1:8000 and check CORS/proxy settings.`,
+    );
+  }
   if (!res.ok) {
     let detail = `HTTP ${res.status}`;
     try {

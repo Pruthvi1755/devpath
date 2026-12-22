@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     app_name: str = "DevPath"
     secret_key: str = "devpath-local-dev-secret-key-change-in-production-0123456789abcdef"
     fernet_key: str = ""
-    allowed_origins: str = "http://localhost:5173,http://localhost:3000,http://127.0.0.1:5173"
+    allowed_origins: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,http://127.0.0.1:3000"
 
     database_url: str = "sqlite:///./devpath.db"
     redis_url: str = "redis://localhost:6379/0"
