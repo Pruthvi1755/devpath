@@ -29,6 +29,13 @@ class Topic(Base):
     xp_reward: Mapped[int] = mapped_column(Integer, default=150, nullable=False)
     summary: Mapped[str] = mapped_column(Text, nullable=False)
 
+    # Phase & track metadata (12-phase structured academy)
+    phase_number: Mapped[int] = mapped_column(Integer, default=1, nullable=False)
+    phase_title: Mapped[str] = mapped_column(String(120), default="Developer Foundations", nullable=False)
+    is_parallel: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    is_optional: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    publication_status: Mapped[str] = mapped_column(String(24), default="published", nullable=False)
+
     # React Flow coordinates
     pos_x: Mapped[float] = mapped_column(Float, default=0.0, nullable=False)
     pos_y: Mapped[float] = mapped_column(Float, default=0.0, nullable=False)
@@ -76,8 +83,10 @@ class SubtopicProgress(Base):
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False)
     topic_id: Mapped[int] = mapped_column(ForeignKey("topics.id", ondelete="CASCADE"), index=True, nullable=False)
-    subtopic_key: Mapped[str] = mapped_column(String(100), nullable=False)
+    subtopic_key: Mapped[str] = mapped_column(String(120), nullable=False)
     completed: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    status: Mapped[str] = mapped_column(String(24), default="not_started", nullable=False)  # not_started|learning|practicing|completed|mastered
+    verified: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
 

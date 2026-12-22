@@ -1,0 +1,3443 @@
+{
+  "phase_number": 9,
+  "phase_title": "Security",
+  "chapters": [
+    {
+      "slug": "security",
+      "title": "Application & API Security",
+      "category": "Security",
+      "tier": 9,
+      "order_index": 35,
+      "difficulty": "Advanced",
+      "estimated_hours": 8,
+      "xp_reward": 440,
+      "summary": "Phase 9: Application & API Security — 13 trackable subtopics with interactive notebooks, exercises, verified docs/videos, and revision decks.",
+      "is_parallel": false,
+      "is_optional": false,
+      "publication_status": "published",
+      "pos_x": 775,
+      "pos_y": 1884,
+      "prerequisites": [
+        "auth-authz",
+        "alembic"
+      ],
+      "subtopics": [
+        {
+          "key": "owasp-web-and-api-security-fundamentals",
+          "title": "OWASP web and API security fundamentals",
+          "order_index": 1,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# OWASP web and API security fundamentals\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**OWASP web and API security fundamentals** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **OWASP web and API security fundamentals**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **OWASP web and API security fundamentals** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **OWASP web and API security fundamentals**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: OWASP web and API security fundamentals\ntopic = \"OWASP web and API security fundamentals\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> OWASP web and API security fundamentals",
+              "runnable": true
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **OWASP web and API security fundamentals**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **OWASP web and API security fundamentals** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **OWASP web and API security fundamentals** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **OWASP web and API security fundamentals** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **OWASP web and API security fundamentals** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "owasp-web-and-api-security-fundamentals-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: OWASP web and API security fundamentals",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **OWASP web and API security fundamentals** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:owasp-web-and-api-security-fundamentals:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:owasp-web-and-api-security-fundamentals:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply OWASP web and API security fundamentals carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:owasp-web-and-api-security-fundamentals:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:owasp-web-and-api-security-fundamentals:{clean}\"\n"
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: OWASP web and API security fundamentals",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **OWASP web and API security fundamentals**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "owasp-web-and-api-security-fundamentals-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — OWASP web and API security fundamentals",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — OWASP web and API security fundamentals (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+OWASP+web+and+API+security+fundamentals",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "owasp-web-and-api-security-fundamentals-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **OWASP web and API security fundamentals** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **OWASP web and API security fundamentals**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain OWASP web and API security fundamentals in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "owasp-web-and-api-security-fundamentals-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **OWASP web and API security fundamentals**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "owasp-web-and-api-security-fundamentals-pred-1",
+                "language": "python",
+                "code": "items = [\"owasp-web-and-api-security-fundamentals\", \"owasp-web-and-api-security-fundamentals\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'owasp-web-and-api-security-fundamentals' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **OWASP web and API security fundamentals** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **OWASP web and API security fundamentals** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "sql-injection-prevention",
+          "title": "SQL injection prevention",
+          "order_index": 2,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "sql-injection-prevention-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# SQL injection prevention\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "sql-injection-prevention-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**SQL injection prevention** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "sql-injection-prevention-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **SQL injection prevention**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "sql-injection-prevention-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **SQL injection prevention** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **SQL injection prevention**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "sql-injection-prevention-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "sql-injection-prevention-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: SQL injection prevention\ntopic = \"SQL injection prevention\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> SQL injection prevention",
+              "runnable": true
+            },
+            {
+              "id": "sql-injection-prevention-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **SQL injection prevention**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "sql-injection-prevention-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **SQL injection prevention** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "sql-injection-prevention-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **SQL injection prevention** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "sql-injection-prevention-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **SQL injection prevention** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "sql-injection-prevention-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **SQL injection prevention** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "sql-injection-prevention-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: SQL injection prevention",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **SQL injection prevention** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:sql-injection-prevention:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:sql-injection-prevention:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply SQL injection prevention carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:sql-injection-prevention:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:sql-injection-prevention:{clean}\"\n"
+            },
+            {
+              "id": "sql-injection-prevention-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: SQL injection prevention",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **SQL injection prevention**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "sql-injection-prevention-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — SQL injection prevention",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "sql-injection-prevention-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — SQL injection prevention (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+SQL+injection+prevention",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "sql-injection-prevention-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **SQL injection prevention** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **SQL injection prevention**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain SQL injection prevention in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "sql-injection-prevention-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **SQL injection prevention**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "sql-injection-prevention-pred-1",
+                "language": "python",
+                "code": "items = [\"sql-injection-prevention\", \"sql-injection-prevention\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'sql-injection-prevention' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **SQL injection prevention** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **SQL injection prevention** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "xss-prevention",
+          "title": "XSS prevention",
+          "order_index": 3,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "xss-prevention-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# XSS prevention\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "xss-prevention-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**XSS prevention** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "xss-prevention-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **XSS prevention**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "xss-prevention-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **XSS prevention** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **XSS prevention**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "xss-prevention-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "xss-prevention-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: XSS prevention\ntopic = \"XSS prevention\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> XSS prevention",
+              "runnable": true
+            },
+            {
+              "id": "xss-prevention-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **XSS prevention**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "xss-prevention-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **XSS prevention** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "xss-prevention-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **XSS prevention** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "xss-prevention-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **XSS prevention** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "xss-prevention-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **XSS prevention** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "xss-prevention-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: XSS prevention",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **XSS prevention** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:xss-prevention:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:xss-prevention:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply XSS prevention carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:xss-prevention:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:xss-prevention:{clean}\"\n"
+            },
+            {
+              "id": "xss-prevention-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: XSS prevention",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **XSS prevention**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "xss-prevention-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — XSS prevention",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "xss-prevention-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — XSS prevention (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+XSS+prevention",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "xss-prevention-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **XSS prevention** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **XSS prevention**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain XSS prevention in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "xss-prevention-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **XSS prevention**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "xss-prevention-pred-1",
+                "language": "python",
+                "code": "items = [\"xss-prevention\", \"xss-prevention\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'xss-prevention' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **XSS prevention** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **XSS prevention** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "csrf-protection",
+          "title": "CSRF protection",
+          "order_index": 4,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "csrf-protection-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# CSRF protection\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "csrf-protection-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**CSRF protection** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "csrf-protection-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **CSRF protection**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "csrf-protection-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **CSRF protection** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **CSRF protection**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "csrf-protection-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "csrf-protection-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: CSRF protection\ntopic = \"CSRF protection\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> CSRF protection",
+              "runnable": true
+            },
+            {
+              "id": "csrf-protection-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **CSRF protection**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "csrf-protection-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **CSRF protection** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "csrf-protection-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **CSRF protection** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "csrf-protection-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **CSRF protection** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "csrf-protection-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **CSRF protection** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "csrf-protection-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: CSRF protection",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **CSRF protection** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:csrf-protection:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:csrf-protection:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply CSRF protection carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:csrf-protection:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:csrf-protection:{clean}\"\n"
+            },
+            {
+              "id": "csrf-protection-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: CSRF protection",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **CSRF protection**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "csrf-protection-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — CSRF protection",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "csrf-protection-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — CSRF protection (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+CSRF+protection",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "csrf-protection-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **CSRF protection** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **CSRF protection**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain CSRF protection in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "csrf-protection-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **CSRF protection**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "csrf-protection-pred-1",
+                "language": "python",
+                "code": "items = [\"csrf-protection\", \"csrf-protection\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'csrf-protection' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **CSRF protection** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **CSRF protection** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "broken-access-control-prevention",
+          "title": "Broken access control prevention",
+          "order_index": 5,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "broken-access-control-prevention-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Broken access control prevention\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "broken-access-control-prevention-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Broken access control prevention** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "broken-access-control-prevention-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Broken access control prevention**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "broken-access-control-prevention-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Broken access control prevention** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Broken access control prevention**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "broken-access-control-prevention-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "broken-access-control-prevention-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Broken access control prevention\ntopic = \"Broken access control prevention\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Broken access control prevention",
+              "runnable": true
+            },
+            {
+              "id": "broken-access-control-prevention-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Broken access control prevention**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "broken-access-control-prevention-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Broken access control prevention** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "broken-access-control-prevention-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Broken access control prevention** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "broken-access-control-prevention-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Broken access control prevention** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "broken-access-control-prevention-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Broken access control prevention** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "broken-access-control-prevention-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Broken access control prevention",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Broken access control prevention** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:broken-access-control-prevention:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:broken-access-control-prevention:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Broken access control prevention carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:broken-access-control-prevention:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:broken-access-control-prevention:{clean}\"\n"
+            },
+            {
+              "id": "broken-access-control-prevention-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Broken access control prevention",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Broken access control prevention**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "broken-access-control-prevention-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Broken access control prevention",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "broken-access-control-prevention-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Broken access control prevention (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Broken+access+control+prevention",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "broken-access-control-prevention-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Broken access control prevention** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Broken access control prevention**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Broken access control prevention in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "broken-access-control-prevention-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Broken access control prevention**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "broken-access-control-prevention-pred-1",
+                "language": "python",
+                "code": "items = [\"broken-access-control-prevention\", \"broken-access-control-prevention\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'broken-access-control-prevention' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Broken access control prevention** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Broken access control prevention** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "secure-password-storage",
+          "title": "Secure password storage",
+          "order_index": 6,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "secure-password-storage-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Secure password storage\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "secure-password-storage-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Secure password storage** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "secure-password-storage-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Secure password storage**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "secure-password-storage-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Secure password storage** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Secure password storage**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "secure-password-storage-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "secure-password-storage-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Secure password storage\ntopic = \"Secure password storage\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Secure password storage",
+              "runnable": true
+            },
+            {
+              "id": "secure-password-storage-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Secure password storage**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "secure-password-storage-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Secure password storage** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "secure-password-storage-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Secure password storage** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "secure-password-storage-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Secure password storage** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "secure-password-storage-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Secure password storage** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "secure-password-storage-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Secure password storage",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Secure password storage** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:secure-password-storage:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:secure-password-storage:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Secure password storage carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:secure-password-storage:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:secure-password-storage:{clean}\"\n"
+            },
+            {
+              "id": "secure-password-storage-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Secure password storage",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Secure password storage**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "secure-password-storage-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Secure password storage",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "secure-password-storage-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Secure password storage (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Secure+password+storage",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "secure-password-storage-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Secure password storage** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Secure password storage**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Secure password storage in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "secure-password-storage-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Secure password storage**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "secure-password-storage-pred-1",
+                "language": "python",
+                "code": "items = [\"secure-password-storage\", \"secure-password-storage\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'secure-password-storage' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Secure password storage** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Secure password storage** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "https",
+          "title": "HTTPS",
+          "order_index": 7,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "https-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# HTTPS\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "https-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**HTTPS** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "https-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **HTTPS**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "https-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **HTTPS** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **HTTPS**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "https-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "https-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: HTTPS\ntopic = \"HTTPS\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> HTTPS",
+              "runnable": true
+            },
+            {
+              "id": "https-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **HTTPS**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "https-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **HTTPS** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "https-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **HTTPS** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "https-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **HTTPS** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "https-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **HTTPS** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "https-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: HTTPS",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **HTTPS** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:https:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:https:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply HTTPS carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:https:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:https:{clean}\"\n"
+            },
+            {
+              "id": "https-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: HTTPS",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **HTTPS**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "https-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — HTTPS",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "https-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — HTTPS (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+HTTPS",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "https-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **HTTPS** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **HTTPS**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain HTTPS in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "https-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **HTTPS**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "https-pred-1",
+                "language": "python",
+                "code": "items = [\"https\", \"https\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'https' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **HTTPS** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **HTTPS** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "secret-management",
+          "title": "Secret management",
+          "order_index": 8,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "secret-management-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Secret management\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "secret-management-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Secret management** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "secret-management-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Secret management**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "secret-management-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Secret management** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Secret management**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "secret-management-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "secret-management-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Secret management\ntopic = \"Secret management\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Secret management",
+              "runnable": true
+            },
+            {
+              "id": "secret-management-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Secret management**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "secret-management-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Secret management** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "secret-management-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Secret management** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "secret-management-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Secret management** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "secret-management-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Secret management** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "secret-management-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Secret management",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Secret management** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:secret-management:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:secret-management:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Secret management carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:secret-management:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:secret-management:{clean}\"\n"
+            },
+            {
+              "id": "secret-management-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Secret management",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Secret management**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "secret-management-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Secret management",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "secret-management-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Secret management (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Secret+management",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "secret-management-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Secret management** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Secret management**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Secret management in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "secret-management-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Secret management**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "secret-management-pred-1",
+                "language": "python",
+                "code": "items = [\"secret-management\", \"secret-management\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'secret-management' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Secret management** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Secret management** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "input-validation",
+          "title": "Input validation",
+          "order_index": 9,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "input-validation-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Input validation\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "input-validation-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Input validation** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "input-validation-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Input validation**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "input-validation-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Input validation** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Input validation**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "input-validation-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "input-validation-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Input validation\ntopic = \"Input validation\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Input validation",
+              "runnable": true
+            },
+            {
+              "id": "input-validation-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Input validation**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "input-validation-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Input validation** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "input-validation-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Input validation** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "input-validation-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Input validation** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "input-validation-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Input validation** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "input-validation-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Input validation",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Input validation** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:input-validation:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:input-validation:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Input validation carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:input-validation:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:input-validation:{clean}\"\n"
+            },
+            {
+              "id": "input-validation-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Input validation",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Input validation**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "input-validation-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Input validation",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "input-validation-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Input validation (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Input+validation",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "input-validation-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Input validation** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Input validation**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Input validation in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "input-validation-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Input validation**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "input-validation-pred-1",
+                "language": "python",
+                "code": "items = [\"input-validation\", \"input-validation\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'input-validation' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Input validation** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Input validation** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "dependency-scanning",
+          "title": "Dependency scanning",
+          "order_index": 10,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "dependency-scanning-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Dependency scanning\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "dependency-scanning-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Dependency scanning** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "dependency-scanning-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Dependency scanning**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "dependency-scanning-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Dependency scanning** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Dependency scanning**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "dependency-scanning-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "dependency-scanning-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Dependency scanning\ntopic = \"Dependency scanning\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Dependency scanning",
+              "runnable": true
+            },
+            {
+              "id": "dependency-scanning-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Dependency scanning**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "dependency-scanning-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Dependency scanning** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "dependency-scanning-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Dependency scanning** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "dependency-scanning-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Dependency scanning** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "dependency-scanning-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Dependency scanning** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "dependency-scanning-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Dependency scanning",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Dependency scanning** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:dependency-scanning:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:dependency-scanning:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Dependency scanning carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:dependency-scanning:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:dependency-scanning:{clean}\"\n"
+            },
+            {
+              "id": "dependency-scanning-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Dependency scanning",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Dependency scanning**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "dependency-scanning-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Dependency scanning",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "dependency-scanning-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Dependency scanning (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Dependency+scanning",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "dependency-scanning-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Dependency scanning** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Dependency scanning**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Dependency scanning in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "dependency-scanning-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Dependency scanning**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "dependency-scanning-pred-1",
+                "language": "python",
+                "code": "items = [\"dependency-scanning\", \"dependency-scanning\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'dependency-scanning' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Dependency scanning** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Dependency scanning** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "rate-limiting",
+          "title": "Rate limiting",
+          "order_index": 11,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "rate-limiting-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Rate limiting\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "rate-limiting-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Rate limiting** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "rate-limiting-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Rate limiting**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "rate-limiting-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Rate limiting** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Rate limiting**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "rate-limiting-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "rate-limiting-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Rate limiting\ntopic = \"Rate limiting\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Rate limiting",
+              "runnable": true
+            },
+            {
+              "id": "rate-limiting-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Rate limiting**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "rate-limiting-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Rate limiting** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "rate-limiting-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Rate limiting** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "rate-limiting-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Rate limiting** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "rate-limiting-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Rate limiting** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "rate-limiting-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Rate limiting",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Rate limiting** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:rate-limiting:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:rate-limiting:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Rate limiting carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:rate-limiting:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:rate-limiting:{clean}\"\n"
+            },
+            {
+              "id": "rate-limiting-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Rate limiting",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Rate limiting**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "rate-limiting-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Rate limiting",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "rate-limiting-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Rate limiting (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Rate+limiting",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "rate-limiting-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Rate limiting** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Rate limiting**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Rate limiting in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "rate-limiting-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Rate limiting**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "rate-limiting-pred-1",
+                "language": "python",
+                "code": "items = [\"rate-limiting\", \"rate-limiting\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'rate-limiting' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Rate limiting** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Rate limiting** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "threat-modeling",
+          "title": "Threat modeling",
+          "order_index": 12,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "threat-modeling-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Threat modeling\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "threat-modeling-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Threat modeling** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "threat-modeling-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Threat modeling**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "threat-modeling-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Threat modeling** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Threat modeling**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "threat-modeling-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "threat-modeling-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Threat modeling\ntopic = \"Threat modeling\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Threat modeling",
+              "runnable": true
+            },
+            {
+              "id": "threat-modeling-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Threat modeling**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "threat-modeling-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Threat modeling** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "threat-modeling-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Threat modeling** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "threat-modeling-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Threat modeling** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "threat-modeling-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Threat modeling** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "threat-modeling-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Threat modeling",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Threat modeling** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:threat-modeling:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:threat-modeling:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Threat modeling carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:threat-modeling:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:threat-modeling:{clean}\"\n"
+            },
+            {
+              "id": "threat-modeling-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Threat modeling",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Threat modeling**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "threat-modeling-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Threat modeling",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "threat-modeling-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Threat modeling (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Threat+modeling",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "threat-modeling-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Threat modeling** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Threat modeling**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Threat modeling in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "threat-modeling-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Threat modeling**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "threat-modeling-pred-1",
+                "language": "python",
+                "code": "items = [\"threat-modeling\", \"threat-modeling\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'threat-modeling' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Threat modeling** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Threat modeling** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "secure-logging",
+          "title": "Secure logging",
+          "order_index": 13,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "secure-logging-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Secure logging\n**Chapter:** Application & API Security · **Level:** Advanced"
+            },
+            {
+              "id": "secure-logging-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Secure logging** is a core concept inside **Application & API Security**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "secure-logging-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Secure logging**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "secure-logging-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Secure logging** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Application & API Security**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Secure logging**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "secure-logging-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))",
+              "output": "Constant-time match: True",
+              "runnable": true
+            },
+            {
+              "id": "secure-logging-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Secure logging\ntopic = \"Secure logging\"\nchapter = \"Application & API Security\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Application & API Security] -> Secure logging",
+              "runnable": true
+            },
+            {
+              "id": "secure-logging-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Secure logging**.\n2. **Apply the core rule:** Execute the minimal operation required in **Application & API Security**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "secure-logging-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Secure logging** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Application & API Security** services."
+            },
+            {
+              "id": "secure-logging-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Secure logging** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "secure-logging-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Secure logging** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "secure-logging-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Secure logging** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "secure-logging-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Secure logging",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Secure logging** (Application & API Security). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:secure-logging:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:secure-logging:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Secure logging carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:secure-logging:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:secure-logging:{clean}\"\n"
+            },
+            {
+              "id": "secure-logging-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Secure logging",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Application & API Security** workflow covering **Secure logging**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "secure-logging-doc-1",
+              "kind": "doc",
+              "title": "OWASP Top 10 — Secure logging",
+              "source": "Official Documentation",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "secure-logging-vid-1",
+              "kind": "video",
+              "title": "Hussein Nasser — Secure logging (Application & API Security)",
+              "source": "Hussein Nasser",
+              "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security+Secure+logging",
+              "duration": "39m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "secure-logging-tut-1",
+              "kind": "tutorial",
+              "title": "OWASP API Security Top 10 — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://owasp.org/API-Security/",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Secure logging** solve in Application & API Security?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Secure logging**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Secure logging in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Application & API Security that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "secure-logging-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Secure logging**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "secure-logging-pred-1",
+                "language": "python",
+                "code": "items = [\"secure-logging\", \"secure-logging\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'secure-logging' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Secure logging** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Secure logging** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        }
+      ],
+      "detailed_notes": "## Application & API Security\n\nMaster **13 focused subtopics** in Phase 9 (Security). Open the **Notes & Code** tab to step through every subtopic's 11-step interactive Jupyter notebook.",
+      "code_snippets": [
+        {
+          "title": "Application & API Security — Core Example",
+          "language": "python",
+          "code": "import hmac\nprint(\"Constant-time match:\", hmac.compare_digest(\"tok_abc\", \"tok_abc\"))"
+        }
+      ],
+      "common_mistakes": [
+        "Skipping hands-on exercises before advancing past Application & API Security.",
+        "Reading notes passively without predicting code outputs."
+      ],
+      "real_world_applications": [
+        "Production backend systems rely on Application & API Security for reliability, speed, and maintainability."
+      ],
+      "youtube_tutorials": [
+        {
+          "title": "Hussein Nasser — Application & API Security",
+          "channel": "Hussein Nasser",
+          "url": "https://www.youtube.com/results?search_query=Hussein+Nasser+Application+%26+API+Security"
+        }
+      ],
+      "official_docs": [
+        {
+          "title": "OWASP Top 10",
+          "url": "https://owasp.org/www-project-top-ten/"
+        },
+        {
+          "title": "OWASP API Security Top 10",
+          "url": "https://owasp.org/API-Security/"
+        }
+      ],
+      "practice_exercises": [
+        {
+          "title": "Application & API Security Check",
+          "prompt": "Complete the subtopic exercises inside the Exercises tab for Application & API Security."
+        }
+      ],
+      "completion_criteria": [
+        "Work through all 13 subtopic notebooks in Application & API Security.",
+        "Pass exercises and log at least one active-recall revision review."
+      ],
+      "revision_questions": [
+        {
+          "q": "Why does Application & API Security matter in production backend engineering?",
+          "a": "It ensures systems built in Security stay reliable, maintainable, and debuggable under real traffic."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3184 @@
+{
+  "phase_number": 12,
+  "phase_title": "Career Readiness",
+  "chapters": [
+    {
+      "slug": "career-readiness",
+      "title": "Career Readiness",
+      "category": "Career Readiness",
+      "tier": 12,
+      "order_index": 44,
+      "difficulty": "Advanced",
+      "estimated_hours": 7,
+      "xp_reward": 420,
+      "summary": "Phase 12: Career Readiness — 12 trackable subtopics with interactive notebooks, exercises, verified docs/videos, and revision decks.",
+      "is_parallel": true,
+      "is_optional": false,
+      "publication_status": "published",
+      "pos_x": 1705,
+      "pos_y": 1512,
+      "prerequisites": [
+        "fastapi",
+        "sql"
+      ],
+      "subtopics": [
+        {
+          "key": "dsa-interview-practice",
+          "title": "DSA interview practice",
+          "order_index": 1,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "dsa-interview-practice-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# DSA interview practice\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "dsa-interview-practice-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**DSA interview practice** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "dsa-interview-practice-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **DSA interview practice**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "dsa-interview-practice-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **DSA interview practice** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **DSA interview practice**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "dsa-interview-practice-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "dsa-interview-practice-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: DSA interview practice\ntopic = \"DSA interview practice\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> DSA interview practice",
+              "runnable": true
+            },
+            {
+              "id": "dsa-interview-practice-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **DSA interview practice**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "dsa-interview-practice-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **DSA interview practice** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "dsa-interview-practice-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **DSA interview practice** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "dsa-interview-practice-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **DSA interview practice** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "dsa-interview-practice-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **DSA interview practice** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "dsa-interview-practice-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: DSA interview practice",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **DSA interview practice** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:dsa-interview-practice:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:dsa-interview-practice:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply DSA interview practice carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:dsa-interview-practice:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:dsa-interview-practice:{clean}\"\n"
+            },
+            {
+              "id": "dsa-interview-practice-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: DSA interview practice",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **DSA interview practice**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "dsa-interview-practice-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — DSA interview practice",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "dsa-interview-practice-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — DSA interview practice (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+DSA+interview+practice",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "dsa-interview-practice-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **DSA interview practice** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **DSA interview practice**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain DSA interview practice in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "dsa-interview-practice-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **DSA interview practice**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "dsa-interview-practice-pred-1",
+                "language": "python",
+                "code": "items = [\"dsa-interview-practice\", \"dsa-interview-practice\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'dsa-interview-practice' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **DSA interview practice** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **DSA interview practice** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "sql-interviews",
+          "title": "SQL interviews",
+          "order_index": 2,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "sql-interviews-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# SQL interviews\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "sql-interviews-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**SQL interviews** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "sql-interviews-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **SQL interviews**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "sql-interviews-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **SQL interviews** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **SQL interviews**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "sql-interviews-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "sql-interviews-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: SQL interviews\ntopic = \"SQL interviews\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> SQL interviews",
+              "runnable": true
+            },
+            {
+              "id": "sql-interviews-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **SQL interviews**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "sql-interviews-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **SQL interviews** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "sql-interviews-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **SQL interviews** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "sql-interviews-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **SQL interviews** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "sql-interviews-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **SQL interviews** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "sql-interviews-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: SQL interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **SQL interviews** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:sql-interviews:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:sql-interviews:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply SQL interviews carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:sql-interviews:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:sql-interviews:{clean}\"\n"
+            },
+            {
+              "id": "sql-interviews-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: SQL interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **SQL interviews**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "sql-interviews-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — SQL interviews",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "sql-interviews-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — SQL interviews (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+SQL+interviews",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "sql-interviews-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **SQL interviews** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **SQL interviews**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain SQL interviews in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "sql-interviews-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **SQL interviews**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "sql-interviews-pred-1",
+                "language": "python",
+                "code": "items = [\"sql-interviews\", \"sql-interviews\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'sql-interviews' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **SQL interviews** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **SQL interviews** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "python-interviews",
+          "title": "Python interviews",
+          "order_index": 3,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "python-interviews-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Python interviews\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "python-interviews-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Python interviews** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "python-interviews-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Python interviews**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "python-interviews-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Python interviews** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Python interviews**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "python-interviews-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "python-interviews-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Python interviews\ntopic = \"Python interviews\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Python interviews",
+              "runnable": true
+            },
+            {
+              "id": "python-interviews-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Python interviews**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "python-interviews-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Python interviews** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "python-interviews-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Python interviews** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "python-interviews-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Python interviews** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "python-interviews-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Python interviews** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "python-interviews-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Python interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Python interviews** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:python-interviews:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:python-interviews:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Python interviews carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:python-interviews:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:python-interviews:{clean}\"\n"
+            },
+            {
+              "id": "python-interviews-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Python interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Python interviews**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "python-interviews-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Python interviews",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "python-interviews-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Python interviews (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Python+interviews",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "python-interviews-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Python interviews** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Python interviews**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Python interviews in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "python-interviews-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Python interviews**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "python-interviews-pred-1",
+                "language": "python",
+                "code": "items = [\"python-interviews\", \"python-interviews\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'python-interviews' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Python interviews** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Python interviews** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "backend-interview-questions",
+          "title": "Backend interview questions",
+          "order_index": 4,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "backend-interview-questions-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Backend interview questions\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "backend-interview-questions-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Backend interview questions** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "backend-interview-questions-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Backend interview questions**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "backend-interview-questions-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Backend interview questions** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Backend interview questions**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "backend-interview-questions-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "backend-interview-questions-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Backend interview questions\ntopic = \"Backend interview questions\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Backend interview questions",
+              "runnable": true
+            },
+            {
+              "id": "backend-interview-questions-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Backend interview questions**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "backend-interview-questions-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Backend interview questions** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "backend-interview-questions-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Backend interview questions** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "backend-interview-questions-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Backend interview questions** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "backend-interview-questions-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Backend interview questions** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "backend-interview-questions-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Backend interview questions",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Backend interview questions** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:backend-interview-questions:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:backend-interview-questions:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Backend interview questions carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:backend-interview-questions:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:backend-interview-questions:{clean}\"\n"
+            },
+            {
+              "id": "backend-interview-questions-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Backend interview questions",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Backend interview questions**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "backend-interview-questions-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Backend interview questions",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "backend-interview-questions-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Backend interview questions (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Backend+interview+questions",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "backend-interview-questions-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Backend interview questions** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Backend interview questions**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Backend interview questions in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "backend-interview-questions-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Backend interview questions**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "backend-interview-questions-pred-1",
+                "language": "python",
+                "code": "items = [\"backend-interview-questions\", \"backend-interview-questions\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'backend-interview-questions' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Backend interview questions** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Backend interview questions** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "low-level-design",
+          "title": "Low-level design",
+          "order_index": 5,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "low-level-design-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Low-level design\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "low-level-design-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Low-level design** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "low-level-design-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Low-level design**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "low-level-design-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Low-level design** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Low-level design**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "low-level-design-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "low-level-design-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Low-level design\ntopic = \"Low-level design\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Low-level design",
+              "runnable": true
+            },
+            {
+              "id": "low-level-design-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Low-level design**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "low-level-design-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Low-level design** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "low-level-design-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Low-level design** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "low-level-design-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Low-level design** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "low-level-design-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Low-level design** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "low-level-design-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Low-level design",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Low-level design** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:low-level-design:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:low-level-design:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Low-level design carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:low-level-design:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:low-level-design:{clean}\"\n"
+            },
+            {
+              "id": "low-level-design-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Low-level design",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Low-level design**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "low-level-design-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Low-level design",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "low-level-design-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Low-level design (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Low-level+design",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "low-level-design-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Low-level design** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Low-level design**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Low-level design in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "low-level-design-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Low-level design**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "low-level-design-pred-1",
+                "language": "python",
+                "code": "items = [\"low-level-design\", \"low-level-design\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'low-level-design' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Low-level design** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Low-level design** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "high-level-design",
+          "title": "High-level design",
+          "order_index": 6,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "high-level-design-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# High-level design\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "high-level-design-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**High-level design** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "high-level-design-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **High-level design**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "high-level-design-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **High-level design** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **High-level design**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "high-level-design-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "high-level-design-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: High-level design\ntopic = \"High-level design\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> High-level design",
+              "runnable": true
+            },
+            {
+              "id": "high-level-design-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **High-level design**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "high-level-design-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **High-level design** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "high-level-design-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **High-level design** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "high-level-design-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **High-level design** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "high-level-design-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **High-level design** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "high-level-design-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: High-level design",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **High-level design** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:high-level-design:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:high-level-design:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply High-level design carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:high-level-design:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:high-level-design:{clean}\"\n"
+            },
+            {
+              "id": "high-level-design-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: High-level design",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **High-level design**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "high-level-design-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — High-level design",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "high-level-design-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — High-level design (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+High-level+design",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "high-level-design-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **High-level design** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **High-level design**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain High-level design in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "high-level-design-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **High-level design**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "high-level-design-pred-1",
+                "language": "python",
+                "code": "items = [\"high-level-design\", \"high-level-design\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'high-level-design' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **High-level design** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **High-level design** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "debugging-interviews",
+          "title": "Debugging interviews",
+          "order_index": 7,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "debugging-interviews-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Debugging interviews\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "debugging-interviews-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Debugging interviews** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "debugging-interviews-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Debugging interviews**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "debugging-interviews-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Debugging interviews** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Debugging interviews**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "debugging-interviews-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "debugging-interviews-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Debugging interviews\ntopic = \"Debugging interviews\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Debugging interviews",
+              "runnable": true
+            },
+            {
+              "id": "debugging-interviews-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Debugging interviews**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "debugging-interviews-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Debugging interviews** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "debugging-interviews-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Debugging interviews** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "debugging-interviews-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Debugging interviews** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "debugging-interviews-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Debugging interviews** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "debugging-interviews-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Debugging interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Debugging interviews** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:debugging-interviews:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:debugging-interviews:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Debugging interviews carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:debugging-interviews:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:debugging-interviews:{clean}\"\n"
+            },
+            {
+              "id": "debugging-interviews-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Debugging interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Debugging interviews**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "debugging-interviews-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Debugging interviews",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "debugging-interviews-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Debugging interviews (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Debugging+interviews",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "debugging-interviews-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Debugging interviews** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Debugging interviews**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Debugging interviews in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "debugging-interviews-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Debugging interviews**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "debugging-interviews-pred-1",
+                "language": "python",
+                "code": "items = [\"debugging-interviews\", \"debugging-interviews\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'debugging-interviews' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Debugging interviews** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Debugging interviews** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "mock-interviews",
+          "title": "Mock interviews",
+          "order_index": 8,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "mock-interviews-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Mock interviews\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "mock-interviews-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Mock interviews** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "mock-interviews-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Mock interviews**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "mock-interviews-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Mock interviews** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Mock interviews**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "mock-interviews-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "mock-interviews-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Mock interviews\ntopic = \"Mock interviews\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Mock interviews",
+              "runnable": true
+            },
+            {
+              "id": "mock-interviews-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Mock interviews**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "mock-interviews-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Mock interviews** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "mock-interviews-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Mock interviews** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "mock-interviews-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Mock interviews** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "mock-interviews-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Mock interviews** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "mock-interviews-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Mock interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Mock interviews** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:mock-interviews:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:mock-interviews:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Mock interviews carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:mock-interviews:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:mock-interviews:{clean}\"\n"
+            },
+            {
+              "id": "mock-interviews-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Mock interviews",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Mock interviews**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "mock-interviews-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Mock interviews",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "mock-interviews-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Mock interviews (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Mock+interviews",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "mock-interviews-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Mock interviews** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Mock interviews**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Mock interviews in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "mock-interviews-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Mock interviews**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "mock-interviews-pred-1",
+                "language": "python",
+                "code": "items = [\"mock-interviews\", \"mock-interviews\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'mock-interviews' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Mock interviews** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Mock interviews** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "resume-preparation",
+          "title": "Resume preparation",
+          "order_index": 9,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "resume-preparation-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Resume preparation\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "resume-preparation-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Resume preparation** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "resume-preparation-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Resume preparation**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "resume-preparation-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Resume preparation** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Resume preparation**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "resume-preparation-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "resume-preparation-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Resume preparation\ntopic = \"Resume preparation\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Resume preparation",
+              "runnable": true
+            },
+            {
+              "id": "resume-preparation-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Resume preparation**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "resume-preparation-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Resume preparation** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "resume-preparation-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Resume preparation** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "resume-preparation-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Resume preparation** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "resume-preparation-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Resume preparation** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "resume-preparation-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Resume preparation",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Resume preparation** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:resume-preparation:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:resume-preparation:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Resume preparation carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:resume-preparation:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:resume-preparation:{clean}\"\n"
+            },
+            {
+              "id": "resume-preparation-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Resume preparation",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Resume preparation**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "resume-preparation-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Resume preparation",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "resume-preparation-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Resume preparation (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Resume+preparation",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "resume-preparation-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Resume preparation** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Resume preparation**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Resume preparation in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "resume-preparation-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Resume preparation**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "resume-preparation-pred-1",
+                "language": "python",
+                "code": "items = [\"resume-preparation\", \"resume-preparation\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'resume-preparation' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Resume preparation** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Resume preparation** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "github-portfolio-development",
+          "title": "GitHub portfolio development",
+          "order_index": 10,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "github-portfolio-development-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# GitHub portfolio development\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "github-portfolio-development-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**GitHub portfolio development** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "github-portfolio-development-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **GitHub portfolio development**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "github-portfolio-development-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **GitHub portfolio development** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **GitHub portfolio development**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "github-portfolio-development-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "github-portfolio-development-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: GitHub portfolio development\ntopic = \"GitHub portfolio development\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> GitHub portfolio development",
+              "runnable": true
+            },
+            {
+              "id": "github-portfolio-development-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **GitHub portfolio development**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "github-portfolio-development-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **GitHub portfolio development** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "github-portfolio-development-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **GitHub portfolio development** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "github-portfolio-development-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **GitHub portfolio development** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "github-portfolio-development-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **GitHub portfolio development** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "github-portfolio-development-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: GitHub portfolio development",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **GitHub portfolio development** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:github-portfolio-development:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:github-portfolio-development:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply GitHub portfolio development carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:github-portfolio-development:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:github-portfolio-development:{clean}\"\n"
+            },
+            {
+              "id": "github-portfolio-development-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: GitHub portfolio development",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **GitHub portfolio development**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "github-portfolio-development-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — GitHub portfolio development",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "github-portfolio-development-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — GitHub portfolio development (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+GitHub+portfolio+development",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "github-portfolio-development-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **GitHub portfolio development** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **GitHub portfolio development**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain GitHub portfolio development in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "github-portfolio-development-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **GitHub portfolio development**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "github-portfolio-development-pred-1",
+                "language": "python",
+                "code": "items = [\"github-portfolio-development\", \"github-portfolio-development\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'github-portfolio-development' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **GitHub portfolio development** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **GitHub portfolio development** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "project-demonstrations",
+          "title": "Project demonstrations",
+          "order_index": 11,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "project-demonstrations-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Project demonstrations\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "project-demonstrations-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Project demonstrations** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "project-demonstrations-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Project demonstrations**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "project-demonstrations-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Project demonstrations** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Project demonstrations**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "project-demonstrations-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "project-demonstrations-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Project demonstrations\ntopic = \"Project demonstrations\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Project demonstrations",
+              "runnable": true
+            },
+            {
+              "id": "project-demonstrations-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Project demonstrations**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "project-demonstrations-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Project demonstrations** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "project-demonstrations-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Project demonstrations** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "project-demonstrations-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Project demonstrations** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "project-demonstrations-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Project demonstrations** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "project-demonstrations-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Project demonstrations",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Project demonstrations** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:project-demonstrations:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:project-demonstrations:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Project demonstrations carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:project-demonstrations:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:project-demonstrations:{clean}\"\n"
+            },
+            {
+              "id": "project-demonstrations-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Project demonstrations",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Project demonstrations**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "project-demonstrations-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Project demonstrations",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "project-demonstrations-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Project demonstrations (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Project+demonstrations",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "project-demonstrations-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Project demonstrations** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Project demonstrations**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Project demonstrations in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "project-demonstrations-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Project demonstrations**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "project-demonstrations-pred-1",
+                "language": "python",
+                "code": "items = [\"project-demonstrations\", \"project-demonstrations\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'project-demonstrations' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Project demonstrations** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Project demonstrations** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        },
+        {
+          "key": "open-source-contributions",
+          "title": "Open-source contributions",
+          "order_index": 12,
+          "estimated_minutes": 35,
+          "publication_status": "published",
+          "lesson_cells": [
+            {
+              "id": "open-source-contributions-s1",
+              "type": "markdown",
+              "section": "title",
+              "step": 1,
+              "title": "1. Topic Title",
+              "content": "# Open-source contributions\n**Chapter:** Career Readiness · **Level:** Advanced"
+            },
+            {
+              "id": "open-source-contributions-s2",
+              "type": "markdown",
+              "section": "what_is_it",
+              "step": 2,
+              "title": "2. What is it?",
+              "content": "**Open-source contributions** is a core concept inside **Career Readiness**. It gives engineers a clear, predictable way to reason about behavior, data flow, or operational reliability when building real software."
+            },
+            {
+              "id": "open-source-contributions-s3",
+              "type": "markdown",
+              "section": "why_needed",
+              "step": 3,
+              "title": "3. Why do we need it?",
+              "content": "Without a solid grasp of **Open-source contributions**, codebases quickly become fragile, hard to debug, or slow under real traffic. Mastering it lets you diagnose problems faster and make sound architectural choices."
+            },
+            {
+              "id": "open-source-contributions-s4",
+              "type": "markdown",
+              "section": "simple_explanation",
+              "step": 4,
+              "title": "4. Simple Explanation",
+              "content": "Think of **Open-source contributions** like a well-labeled checkpoint in a workshop. Instead of guessing what happens inside **Career Readiness**, you follow a small set of rules that keep inputs clean, actions repeatable, and outputs verifiable.",
+              "expandable": "Deep dive: start by observing a single small input passing through **Open-source contributions**. Trace how state changes before scaling up to production edge cases, concurrency, or failure recovery."
+            },
+            {
+              "id": "open-source-contributions-s5",
+              "type": "code",
+              "section": "syntax",
+              "step": 5,
+              "title": "5. Syntax & Pattern",
+              "language": "python",
+              "content": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))",
+              "output": "S: Slow API | T: Cut p95 | A: Added index | R: 420ms -> 22ms",
+              "runnable": true
+            },
+            {
+              "id": "open-source-contributions-s6",
+              "type": "code",
+              "section": "beginner_example",
+              "step": 6,
+              "title": "6. Beginner Example",
+              "language": "python",
+              "content": "# Beginner practice snippet for: Open-source contributions\ntopic = \"Open-source contributions\"\nchapter = \"Career Readiness\"\nprint(f\"Practicing [{chapter}] -> {topic}\")",
+              "output": "Practicing [Career Readiness] -> Open-source contributions",
+              "runnable": true
+            },
+            {
+              "id": "open-source-contributions-s7",
+              "type": "markdown",
+              "section": "step_by_step",
+              "step": 7,
+              "title": "7. Step-by-Step Explanation",
+              "content": "1. **Identify the input:** Decide what data, command, or request enters **Open-source contributions**.\n2. **Apply the core rule:** Execute the minimal operation required in **Career Readiness**.\n3. **Inspect the output:** Verify expected output and check error paths.\n4. **Test an edge case:** Try empty input, invalid input, or repeated execution."
+            },
+            {
+              "id": "open-source-contributions-s8",
+              "type": "markdown",
+              "section": "real_world_usage",
+              "step": 8,
+              "title": "8. Real-World Developer Usage",
+              "content": "Backend teams rely on **Open-source contributions** daily during feature delivery, incident triage, code review, and automated CI checks inside production **Career Readiness** services."
+            },
+            {
+              "id": "open-source-contributions-s9",
+              "type": "markdown",
+              "section": "common_mistakes",
+              "step": 9,
+              "title": "9. Common Mistakes",
+              "content": "- Skipping small hands-on experiments with **Open-source contributions** before using it in a larger project.\n- Ignoring error messages or assuming the happy path always succeeds.\n- Memorizing syntax without tracing *why* it works."
+            },
+            {
+              "id": "open-source-contributions-s10",
+              "type": "markdown",
+              "section": "best_practices",
+              "step": 10,
+              "title": "10. Best Practices",
+              "content": "- Keep examples of **Open-source contributions** small, explicit, and easy to verify.\n- Always handle invalid or unexpected inputs cleanly.\n- Write down one short takeaway in your personal notes after practicing."
+            },
+            {
+              "id": "open-source-contributions-s11",
+              "type": "markdown",
+              "section": "quick_check",
+              "step": 11,
+              "title": "11. Quick Knowledge Check",
+              "content": "In 2 sentences, explain **Open-source contributions** to a beginner: what problem does it solve, and what is one mistake to avoid when applying it?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "open-source-contributions-ex-1",
+              "kind": "fundamental",
+              "title": "Practice: Open-source contributions",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Implement a clean function `solve(value)` demonstrating your understanding of **Open-source contributions** (Career Readiness). It should validate non-empty string input and return a normalized summary string.",
+              "requirements": [
+                "Accept a string `value` and strip surrounding whitespace.",
+                "Raise `ValueError` if `value` is empty after stripping.",
+                "Return `'OK:open-source-contributions:<normalized>'` in lowercase."
+              ],
+              "expected_output": "solve('  Ready  ') -> 'OK:open-source-contributions:ready'",
+              "constraints": [
+                "Use Python standard library only.",
+                "Do not silently swallow invalid inputs."
+              ],
+              "starter_code": "def solve(value: str) -> str:\n    # Apply Open-source contributions carefully\n    raise NotImplementedError(\"Implement solve\")\n",
+              "visible_tests": [
+                {
+                  "name": "normalizes_input",
+                  "code": "assert solve(\"  Ready  \") == \"OK:open-source-contributions:ready\""
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "rejects_blank",
+                  "code": "try:\n    solve(\"   \")\n    raise AssertionError(\"Expected ValueError\")\nexcept ValueError:\n    pass"
+                }
+              ],
+              "hints": [
+                "Start with `clean = value.strip().lower()`.",
+                "Check `if not clean: raise ValueError('value must not be empty')` before formatting the return string."
+              ],
+              "solution": "def solve(value: str) -> str:\n    clean = value.strip().lower()\n    if not clean:\n        raise ValueError(\"value must not be empty\")\n    return f\"OK:open-source-contributions:{clean}\"\n"
+            },
+            {
+              "id": "open-source-contributions-ex-2",
+              "kind": "debugging",
+              "title": "Debug & Harden: Open-source contributions",
+              "difficulty": "Advanced",
+              "language": "python",
+              "problem": "Write a real-world check function `checklist_summary(items)` for a **Career Readiness** workflow covering **Open-source contributions**. Return the count of unique non-empty steps.",
+              "requirements": [
+                "Ignore empty or whitespace-only entries.",
+                "Deduplicate case-insensitively.",
+                "Return an integer count."
+              ],
+              "expected_output": "checklist_summary(['Init', 'init', ' ', 'Test']) -> 2",
+              "constraints": [
+                "Pure function with no global state."
+              ],
+              "starter_code": "def checklist_summary(items: list[str]) -> int:\n    # Fix/implement deduplicated step counter\n    return 0\n",
+              "visible_tests": [
+                {
+                  "name": "counts_unique",
+                  "code": "assert checklist_summary([\"Init\", \"init\", \" \", \"Test\"]) == 2"
+                }
+              ],
+              "hidden_tests": [
+                {
+                  "name": "handles_empty",
+                  "code": "assert checklist_summary([]) == 0"
+                }
+              ],
+              "hints": [
+                "Use a Python `set` comprehension to normalize and deduplicate.",
+                "Filter with `if item.strip()` inside the comprehension."
+              ],
+              "solution": "def checklist_summary(items: list[str]) -> int:\n    return len({item.strip().lower() for item in items if item.strip()})\n"
+            }
+          ],
+          "resources": [
+            {
+              "id": "open-source-contributions-doc-1",
+              "kind": "doc",
+              "title": "Tech Interview Handbook — Open-source contributions",
+              "source": "Official Documentation",
+              "url": "https://www.techinterviewhandbook.org/",
+              "duration": "15m read",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "open-source-contributions-vid-1",
+              "kind": "video",
+              "title": "ByteByteGo — Open-source contributions (Career Readiness)",
+              "source": "ByteByteGo",
+              "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness+Open-source+contributions",
+              "duration": "45m",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": "open-source-contributions-tut-1",
+              "kind": "tutorial",
+              "title": "NeetCode Practice Roadmap — Practical Reference",
+              "source": "Written Guide",
+              "url": "https://neetcode.io/roadmap",
+              "duration": "20m read",
+              "difficulty": "Advanced"
+            }
+          ],
+          "revision_data": {
+            "flashcards": [
+              {
+                "front": "What core problem does **Open-source contributions** solve in Career Readiness?",
+                "back": "It provides a reliable, repeatable pattern for handling this concern cleanly, reducing bugs and improving debuggability."
+              },
+              {
+                "front": "Name one common mistake engineers make with **Open-source contributions**.",
+                "back": "Assuming the happy path always succeeds and skipping boundary/error-case verification."
+              }
+            ],
+            "active_recall": [
+              {
+                "q": "Explain Open-source contributions in your own words without jargon.",
+                "a": "Think of it as a structured checkpoint inside Career Readiness that guarantees predictable inputs, safe execution, and verifiable output."
+              }
+            ],
+            "mcqs": [
+              {
+                "id": "open-source-contributions-mcq-1",
+                "question": "Which practice best reflects strong engineering mastery of **Open-source contributions**?",
+                "options": [
+                  "Memorizing commands without testing them",
+                  "Testing both normal inputs and invalid edge cases cleanly",
+                  "Ignoring error logs until production fails",
+                  "Skipping documentation and jumping straight to copy-paste"
+                ],
+                "correct_index": 1,
+                "explanation": "Strong engineers verify both happy paths and failure/edge cases with clear feedback."
+              }
+            ],
+            "code_predictions": [
+              {
+                "id": "open-source-contributions-pred-1",
+                "language": "python",
+                "code": "items = [\"open-source-contributions\", \"open-source-contributions\", \"review\"]\nprint(len(set(items)))",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "Error"
+                ],
+                "correct_index": 1,
+                "explanation": "Converting the list to a set removes duplicate 'open-source-contributions' entries, leaving 2 unique elements."
+              }
+            ],
+            "interview_questions": [
+              "How have you applied **Open-source contributions** in a real backend project, and what trade-off did you consider?"
+            ],
+            "explanation_challenges": [
+              "Teach **Open-source contributions** to a junior teammate in under 60 seconds using one concrete example."
+            ]
+          }
+        }
+      ],
+      "detailed_notes": "## Career Readiness\n\nMaster **12 focused subtopics** in Phase 12 (Career Readiness). Open the **Notes & Code** tab to step through every subtopic's 11-step interactive Jupyter notebook.",
+      "code_snippets": [
+        {
+          "title": "Career Readiness — Core Example",
+          "language": "python",
+          "code": "def star_answer(s: str, t: str, a: str, r: str) -> str:\n    return f\"S: {s} | T: {t} | A: {a} | R: {r}\"\n\nprint(star_answer(\"Slow API\", \"Cut p95\", \"Added index\", \"420ms -> 22ms\"))"
+        }
+      ],
+      "common_mistakes": [
+        "Skipping hands-on exercises before advancing past Career Readiness.",
+        "Reading notes passively without predicting code outputs."
+      ],
+      "real_world_applications": [
+        "Production backend systems rely on Career Readiness for reliability, speed, and maintainability."
+      ],
+      "youtube_tutorials": [
+        {
+          "title": "ByteByteGo — Career Readiness",
+          "channel": "ByteByteGo",
+          "url": "https://www.youtube.com/results?search_query=ByteByteGo+Career+Readiness"
+        }
+      ],
+      "official_docs": [
+        {
+          "title": "Tech Interview Handbook",
+          "url": "https://www.techinterviewhandbook.org/"
+        },
+        {
+          "title": "NeetCode Practice Roadmap",
+          "url": "https://neetcode.io/roadmap"
+        }
+      ],
+      "practice_exercises": [
+        {
+          "title": "Career Readiness Check",
+          "prompt": "Complete the subtopic exercises inside the Exercises tab for Career Readiness."
+        }
+      ],
+      "completion_criteria": [
+        "Work through all 12 subtopic notebooks in Career Readiness.",
+        "Pass exercises and log at least one active-recall revision review."
+      ],
+      "revision_questions": [
+        {
+          "q": "Why does Career Readiness matter in production backend engineering?",
+          "a": "It ensures systems built in Career Readiness stay reliable, maintainable, and debuggable under real traffic."
+        }
+      ]
+    }
+  ]
+}

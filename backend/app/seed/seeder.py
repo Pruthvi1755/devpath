@@ -1,4 +1,4 @@
-"""Idempotent database seeder for DevPath curriculum, assignments & achievements."""
+"""Idempotent database seeder for DevPath Academy curriculum, 15 projects & achievements."""
 from __future__ import annotations
 
 from sqlalchemy import select
@@ -10,31 +10,24 @@ from app.models.curriculum import Topic
 from app.models.progression import Achievement
 from app.seed.achievements_data import ACHIEVEMENTS
 from app.seed.assignments_data import ASSIGNMENTS
-from app.seed.topics_part1 import TOPICS_PART_1
-from app.seed.topics_part2 import TOPICS_PART_2
+from app.seed.extra_assignments_data import EXTRA_ASSIGNMENTS
+from app.services.curriculum_loader import load_all_phase_files
 
-ALL_TOPICS = TOPICS_PART_1 + TOPICS_PART_2
+ALL_ASSIGNMENTS = ASSIGNMENTS + EXTRA_ASSIGNMENTS
 
 
 def seed_all(db: Session) -> dict[str, int]:
-    topics_created = 0
-    slug_to_topic: dict[str, Topic] = {}
-
-    for data in ALL_TOPICS:
-        topic = db.scalars(select(Topic).where(Topic.slug == data["slug"])).first()
-        if topic is None:
-            topic = Topic(**data)
-            db.add(topic)
-            db.flush()
-            topics_created += 1
-        else:
-            for key, value in data.items():
-                setattr(topic, key, value)
-        slug_to_topic[topic.slug] = topic
+    """Load 12-phase curriculum JSON files, 15 progressive projects & achievements without losing user progress."""
+    curriculum_stats = load_all_phase_files(db)
+    slug_to_topic: dict[str, Topic] = {
+        t.slug: t for t in db.scalars(select(Topic)).all()
+    }
 
     assignments_created = 0
-    for data in ASSIGNMENTS:
-        topic = slug_to_topic[data["topic_slug"]]
+    for data in ALL_ASSIGNMENTS:
+        topic = slug_to_topic.get(data["topic_slug"])
+        if topic is None:
+            continue
         payload = {k: v for k, v in data.items() if k != "topic_slug"}
         payload["topic_id"] = topic.id
 
@@ -59,9 +52,9 @@ def seed_all(db: Session) -> dict[str, int]:
 
     db.commit()
     return {
-        "topics_total": len(ALL_TOPICS),
-        "topics_created": topics_created,
-        "assignments_total": len(ASSIGNMENTS),
+        **curriculum_stats,
+        "topics_total": len(slug_to_topic),
+        "assignments_total": len(ALL_ASSIGNMENTS),
         "assignments_created": assignments_created,
         "achievements_total": len(ACHIEVEMENTS),
         "achievements_created": achievements_created,
@@ -72,7 +65,7 @@ def main() -> None:
     db = SessionLocal()
     try:
         stats = seed_all(db)
-        print(f"Seeded DevPath database: {stats}")
+        print(f"Seeded DevPath Academy database: {stats}")
     finally:
         db.close()
 

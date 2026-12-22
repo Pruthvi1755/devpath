@@ -148,7 +148,10 @@ def recompute_user_topic_graph(db: Session, user: User) -> dict[int, TopicProgre
         if tp.status == "completed":
             continue
         prereqs_met = all(
-            p in completed_slugs or p not in slug_to_topic for p in (topic.prerequisites or [])
+            p in completed_slugs
+            or p not in slug_to_topic
+            or (slug_to_topic[p].is_parallel and not topic.is_parallel)
+            for p in (topic.prerequisites or [])
         )
         has_work = tp.mastery_pct > 0 or bool(sub_done_by_topic.get(topic.id))
         if has_work:
@@ -471,12 +474,13 @@ def schedule_sm2_revision(
         item.repetitions = 0
         item.interval_days = 1
     else:
-        if item.repetitions == 0:
-            item.interval_days = 1
-        elif item.repetitions == 1:
-            item.interval_days = 4
+        ladder = [1, 3, 7, 14, 30]
+        if item.repetitions < len(ladder):
+            base = ladder[item.repetitions]
+            # Slightly extend on perfect recall (5/5), keep tight on 3/5
+            item.interval_days = base if confidence <= 4 else min(30, round(base * 1.15)) if item.repetitions > 0 else 1
         else:
-            item.interval_days = max(2, round(item.interval_days * item.ease_factor))
+            item.interval_days = max(30, round(item.interval_days * item.ease_factor))
         item.repetitions += 1
 
     ef = item.ease_factor + (0.1 - (5 - confidence) * (0.08 + (5 - confidence) * 0.02))

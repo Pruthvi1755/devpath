@@ -1,3 +1,10 @@
+from app.models.academy import (
+    ExerciseSubmission,
+    NotebookAnnotation,
+    ResourceProgress,
+    StickyNote,
+    SubtopicLesson,
+)
 from app.models.assignment import Assignment, AssignmentSubmission
 from app.models.curriculum import PersonalNote, RevisionItem, SubtopicProgress, Topic, TopicProgress
 from app.models.mentor import MentorConversation, MentorMessage
@@ -11,6 +18,11 @@ __all__ = [
     "Topic",
     "TopicProgress",
     "SubtopicProgress",
+    "SubtopicLesson",
+    "ExerciseSubmission",
+    "ResourceProgress",
+    "StickyNote",
+    "NotebookAnnotation",
     "PersonalNote",
     "RevisionItem",
     "Assignment",

@@ -5,8 +5,20 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.config import get_settings
-from app.database import Base, SessionLocal, engine
-from app.routers import assignments, auth, curriculum, github, mentor, progression, sandbox, workspace
+from app.database import Base, SessionLocal, engine, ensure_sqlite_academy_columns
+from app.routers import (
+    academy,
+    assignments,
+    auth,
+    cms,
+    curriculum,
+    github,
+    mentor,
+    notes,
+    progression,
+    sandbox,
+    workspace,
+)
 from app.seed.seeder import seed_all
 from app.utils.redis_client import cache
 
@@ -18,6 +30,7 @@ async def lifespan(_app: FastAPI):
     # Ensure schema exists for local SQLite quick-starts; PostgreSQL deployments run Alembic migrations.
     if settings.database_url.startswith("sqlite"):
         Base.metadata.create_all(bind=engine)
+        ensure_sqlite_academy_columns()
     db = SessionLocal()
     try:
         seed_all(db)
@@ -63,6 +76,9 @@ def create_app() -> FastAPI:
     api_prefix = "/api/v1"
     app.include_router(auth.router, prefix=api_prefix)
     app.include_router(curriculum.router, prefix=api_prefix)
+    app.include_router(academy.router, prefix=api_prefix)
+    app.include_router(notes.router, prefix=api_prefix)
+    app.include_router(cms.router, prefix=api_prefix)
     app.include_router(assignments.router, prefix=api_prefix)
     app.include_router(workspace.router, prefix=api_prefix)
     app.include_router(sandbox.router, prefix=api_prefix)

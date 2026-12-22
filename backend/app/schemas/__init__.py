@@ -55,11 +55,17 @@ class RoadmapNodeOut(BaseModel):
     summary: str
     pos_x: float
     pos_y: float
+    phase_number: int = 1
+    phase_title: str = "Developer Foundations"
+    is_parallel: bool = False
+    is_optional: bool = False
+    publication_status: str = "published"
     prerequisites: list[str]
     status: str
     mastery_pct: float
     subtopics_done: int
     subtopics_total: int
+    verified_subtopics: int = 0
     assignments_passed: int
     assignments_total: int
 
@@ -90,6 +96,13 @@ class TopicDetailOut(BaseModel):
     mastery_pct: float
     quiz_score_pct: float
     completed_subtopics: list[str]
+    subtopic_statuses: dict[str, dict[str, Any]] = {}
+    phase_number: int = 1
+    phase_title: str = "Developer Foundations"
+    is_parallel: bool = False
+    is_optional: bool = False
+    recommended_next_slug: str | None = None
+    recommended_next_title: str | None = None
     personal_note: str
     next_review_date: str | None
     assignments: list[dict[str, Any]]

@@ -3,7 +3,7 @@
 ASSIGNMENTS = [
     {
         "slug": "cli-file-organizer",
-        "topic_slug": "python-core",
+        "topic_slug": "python-fundamentals",
         "title": "01. CLI File Organizer",
         "difficulty": "Beginner",
         "order_index": 1,
@@ -84,7 +84,7 @@ def plan_organization(filenames: list[str]) -> dict[str, str]:
     },
     {
         "slug": "expense-tracker",
-        "topic_slug": "oop-patterns",
+        "topic_slug": "oop",
         "title": "02. Expense Tracker (OOP Ledger)",
         "difficulty": "Beginner",
         "order_index": 2,
@@ -225,7 +225,7 @@ def analyze_logs(lines: Iterable[str], top_k: int = 3) -> dict:
     },
     {
         "slug": "rest-api-tasks",
-        "topic_slug": "fastapi-stack",
+        "topic_slug": "fastapi",
         "title": "04. REST API Service Layer",
         "difficulty": "Intermediate",
         "order_index": 4,
@@ -383,7 +383,7 @@ class AuthService:
     },
     {
         "slug": "url-shortener",
-        "topic_slug": "sql-postgresql",
+        "topic_slug": "api-fundamentals",
         "title": "06. URL Shortener Engine",
         "difficulty": "Intermediate",
         "order_index": 6,
@@ -452,7 +452,7 @@ class URLShortener:
     },
     {
         "slug": "job-scheduler",
-        "topic_slug": "async-concurrency",
+        "topic_slug": "concurrency-async",
         "title": "07. Priority Job Scheduling System",
         "difficulty": "Advanced",
         "order_index": 7,
@@ -638,7 +638,7 @@ class TaskProcessor:
     },
     {
         "slug": "booking-platform",
-        "topic_slug": "production-projects",
+        "topic_slug": "software-architecture",
         "title": "10. Production-Grade Booking Platform (Capstone)",
         "difficulty": "Advanced",
         "order_index": 10,

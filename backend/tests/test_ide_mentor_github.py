@@ -72,7 +72,7 @@ def test_assignments_never_marked_complete_without_sandbox_pass(client: TestClie
     listing = client.get("/api/v1/assignments", headers=auth_headers)
     assert listing.status_code == 200
     items = listing.json()
-    assert len(items) == 10
+    assert len(items) == 15
     assert any(a["is_capstone"] and a["slug"] == "booking-platform" for a in items)
 
     submit = client.post(
