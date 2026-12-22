@@ -126,10 +126,15 @@ export function MentorPanel({
           <Bot className="w-4 h-4 text-neon shrink-0" />
           <div className="min-w-0">
             <div className="font-pixel text-xs text-slate-100 truncate">AI SOCRATIC MENTOR</div>
-            <div className="text-[9px] text-slate-400 truncate">
-              {statusInfo?.openai_configured
-                ? `LIVE · ${statusInfo.model}`
-                : 'LOCAL SOCRATIC FALLBACK (set OPENAI_API_KEY in .env for live GPT)'}
+            <div
+              className="text-[9px] text-slate-400 truncate"
+              title={
+                statusInfo?.openai_configured
+                  ? `Connected to OpenAI (${statusInfo.model})`
+                  : 'Using built-in Socratic fallback. Set OPENAI_API_KEY in backend .env for live GPT responses.'
+              }
+            >
+              {statusInfo?.openai_configured ? `LIVE · ${statusInfo.model}` : 'LOCAL FALLBACK · Socratic Mode'}
             </div>
           </div>
         </div>

@@ -29,20 +29,24 @@ export function Heatmap({ days, title = 'LEARNING ACTIVITY HEATMAP' }: HeatmapPr
           <h3 className="font-pixel text-sm tracking-wider text-slate-100 uppercase">{title}</h3>
         </div>
         <div className="text-[11px] text-slate-400">
-          <span className="text-neon font-semibold">{totalActions}</span> verified actions ·{' '}
+          <span className="text-neon font-semibold">{totalActions}</span> verified{' '}
+          {totalActions === 1 ? 'action' : 'actions'} ·{' '}
           <span className="text-phosphor font-semibold">{totalXp} XP</span> (last {days.length}d)
         </div>
       </div>
 
       <div className="overflow-x-auto pb-1">
-        <div className="inline-flex gap-[3px]">
+        <div
+          className="grid gap-[4px] min-w-[360px]"
+          style={{ gridTemplateColumns: `repeat(${weeks.length}, minmax(12px, 1fr))` }}
+        >
           {weeks.map((week, wIdx) => (
-            <div key={wIdx} className="flex flex-col gap-[3px]">
+            <div key={wIdx} className="grid grid-rows-7 gap-[4px]">
               {week.map((day) => (
                 <div
                   key={day.date}
                   title={`${day.date}: ${day.count} action(s), +${day.xp} XP`}
-                  className={`w-[11px] h-[11px] border ${LEVEL_COLORS[day.level]} transition-transform hover:scale-125`}
+                  className={`h-[14px] w-full border ${LEVEL_COLORS[day.level]} transition-transform hover:scale-110 hover:z-10`}
                 />
               ))}
             </div>

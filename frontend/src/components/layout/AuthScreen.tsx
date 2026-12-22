@@ -51,7 +51,7 @@ export function AuthScreen({ onAuthenticated }: { onAuthenticated: (user: User) 
       />
 
       <div className="relative z-10 w-full max-w-xl">
-        <pre className="text-neon text-[8px] sm:text-[10px] leading-[1.15] text-center mb-2 select-none overflow-x-auto">
+        <pre className="text-neon text-[6.5px] sm:text-[9.5px] leading-[1.15] text-center mb-2 select-none overflow-hidden whitespace-pre">
           {ASCII_LOGO}
         </pre>
         <p className="text-center text-xs text-slate-400 mb-6 tracking-widest uppercase">

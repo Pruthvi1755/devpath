@@ -155,12 +155,19 @@ export function AssignmentsView({
                       >
                         TOPIC: {active.topic_title} →
                       </button>
-                      <span className="text-slate-400">GitHub dir: `{active.github_dir}/`</span>
+                      <span className="text-slate-400">
+                        GitHub dir:{' '}
+                        <code className="px-1 py-0.5 bg-void border border-borderline text-neon text-[10px]">
+                          {active.github_dir}/
+                        </code>
+                      </span>
                     </div>
                     <h2 className="font-pixel text-2xl text-slate-100">{active.title}</h2>
-                    <p className="text-xs text-slate-300 mt-1.5 leading-relaxed">{active.description}</p>
+                    <p className="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                      <InlineCode text={active.description} />
+                    </p>
                   </div>
-                  <div className="flex flex-col gap-2 shrink-0">
+                  <div className="flex flex-wrap gap-2 shrink-0">
                     <button
                       type="button"
                       onClick={() => onOpenInIde(active)}
@@ -186,7 +193,9 @@ export function AssignmentsView({
                     </h3>
                     <ul className="space-y-1.5 text-xs text-slate-300 list-disc pl-4 marker:text-neon">
                       {active.requirements.map((r, i) => (
-                        <li key={i}>{r}</li>
+                        <li key={i}>
+                          <InlineCode text={r} />
+                        </li>
                       ))}
                     </ul>
                   </div>
@@ -197,7 +206,9 @@ export function AssignmentsView({
                     </h3>
                     <ul className="space-y-1.5 text-xs text-slate-300 list-disc pl-4 marker:text-amberterm">
                       {active.constraints.map((c, i) => (
-                        <li key={i}>{c}</li>
+                        <li key={i}>
+                          <InlineCode text={c} />
+                        </li>
                       ))}
                     </ul>
                   </div>
@@ -273,6 +284,26 @@ export function AssignmentsView({
         </div>
       )}
     </div>
+  );
+}
+
+function InlineCode({ text }: { text: string }) {
+  const parts = text.split(/(`[^`]+`)/g);
+  return (
+    <>
+      {parts.map((part, idx) =>
+        part.startsWith('`') && part.endsWith('`') && part.length > 2 ? (
+          <code
+            key={idx}
+            className="px-1 py-0.5 bg-panel border border-borderline text-neon text-[11px] rounded-[2px]"
+          >
+            {part.slice(1, -1)}
+          </code>
+        ) : (
+          <span key={idx}>{part}</span>
+        ),
+      )}
+    </>
   );
 }
 

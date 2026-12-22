@@ -288,7 +288,7 @@ function StatCard({
         <span className="text-[10px] tracking-wider text-slate-400">{label}</span>
         {icon}
       </div>
-      <div className="font-pixel text-2xl text-slate-100">{value}</div>
+      <div className="font-mono font-bold tabular-nums text-2xl text-slate-100">{value}</div>
       <div className="text-[10px] text-slate-500 mt-0.5">{sub}</div>
     </div>
   );

@@ -55,7 +55,16 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
     let detail = `HTTP ${res.status}`;
     try {
       const data = await res.json();
-      detail = data.detail || detail;
+      if (typeof data.detail === 'string') {
+        detail = data.detail;
+      } else if (Array.isArray(data.detail)) {
+        detail = data.detail
+          .map((item: { loc?: (string | number)[]; msg?: string }) => {
+            const field = item.loc ? String(item.loc[item.loc.length - 1] ?? '') : '';
+            return field ? `${field}: ${item.msg || 'invalid value'}` : item.msg || 'invalid value';
+          })
+          .join(' · ');
+      }
     } catch {
       // ignore non-JSON body
     }

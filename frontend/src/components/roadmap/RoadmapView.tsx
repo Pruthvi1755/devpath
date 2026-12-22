@@ -172,14 +172,15 @@ export function RoadmapView({
           <Background color="#1a2430" gap={28} size={1} />
           <Controls />
           <MiniMap
+            style={{ backgroundColor: '#111827', border: '1px solid #334155' }}
             nodeColor={(n) => {
               const status = (n.data as SkillNodeData)?.topic?.status;
               if (status === 'completed') return '#39ff14';
               if (status === 'in_progress') return '#38bdf8';
               if (status === 'available') return '#f59e0b';
-              return '#334155';
+              return '#64748b';
             }}
-            maskColor="rgba(8, 11, 15, 0.75)"
+            maskColor="rgba(8, 11, 15, 0.55)"
           />
         </ReactFlow>
       </div>

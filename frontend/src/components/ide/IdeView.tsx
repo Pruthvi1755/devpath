@@ -795,9 +795,7 @@ export function IdeView({
                       activeAssignment?.slug === a.slug ? 'text-cyanterm' : 'text-slate-400'
                     }`}
                   >
-                    <span className="truncate">
-                      {a.order_index}. {a.title}
-                    </span>
+                    <span className="truncate">{a.title}</span>
                     {a.status === 'passed' && <CheckCircle2 className="w-3 h-3 text-neon shrink-0" />}
                   </button>
                 ))}
