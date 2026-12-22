@@ -1,4 +1,6 @@
-export type ViewMode = 'dashboard' | 'roadmap' | 'ide' | 'assignments' | 'github';
+export type ViewMode = 'dashboard' | 'roadmap' | 'ide' | 'assignments' | 'github' | 'cms';
+
+export type SubtopicStatus = 'not_started' | 'learning' | 'practicing' | 'completed' | 'mastered';
 
 export type MentorMode = 'explain' | 'clarify' | 'hint' | 'review' | 'debug' | 'interview' | 'quiz';
 
@@ -28,11 +30,17 @@ export interface RoadmapNode {
   summary: string;
   pos_x: number;
   pos_y: number;
+  phase_number: number;
+  phase_title: string;
+  is_parallel: boolean;
+  is_optional: boolean;
+  publication_status: string;
   prerequisites: string[];
   status: 'locked' | 'available' | 'in_progress' | 'completed';
   mastery_pct: number;
   subtopics_done: number;
   subtopics_total: number;
+  verified_subtopics: number;
   assignments_passed: number;
   assignments_total: number;
 }
@@ -63,6 +71,13 @@ export interface TopicDetail {
   mastery_pct: number;
   quiz_score_pct: number;
   completed_subtopics: string[];
+  subtopic_statuses: Record<string, { status: SubtopicStatus; completed: boolean; verified: boolean }>;
+  phase_number: number;
+  phase_title: string;
+  is_parallel: boolean;
+  is_optional: boolean;
+  recommended_next_slug: string | null;
+  recommended_next_title: string | null;
   personal_note: string;
   next_review_date: string | null;
   assignments: {
@@ -240,4 +255,145 @@ export interface GitHubCommit {
   author: string;
   date: string;
   url: string;
+}
+
+export interface NotebookCell {
+  id: string;
+  type: 'markdown' | 'code';
+  section: string;
+  step: number;
+  title: string;
+  content: string;
+  language?: string;
+  output?: string;
+  expandable?: string;
+  runnable?: boolean;
+}
+
+export interface SubtopicExercise {
+  id: string;
+  kind: string;
+  title: string;
+  difficulty: string;
+  language: string;
+  problem: string;
+  requirements: string[];
+  expected_output: string;
+  constraints: string[];
+  starter_code: string;
+  visible_tests: { name: string; code: string }[];
+  hidden_test_count: number;
+  hints_total: number;
+  hints_unlocked: number;
+  unlocked_hints: string[];
+  attempted: boolean;
+  passed: boolean;
+  solution: string | null;
+  last_submission: {
+    status: string;
+    tests_passed: number;
+    tests_total: number;
+    feedback: string;
+    test_results: { name: string; hidden?: boolean; passed: boolean; error: string }[];
+    created_at: string;
+  } | null;
+}
+
+export interface SubtopicResource {
+  id: string;
+  kind: 'doc' | 'video' | 'tutorial' | 'reading';
+  title: string;
+  source: string;
+  url: string;
+  duration?: string;
+  difficulty?: string;
+  completed: boolean;
+}
+
+export interface SubtopicRevisionData {
+  flashcards?: { front: string; back: string }[];
+  active_recall?: { q: string; a: string }[];
+  mcqs?: { id: string; question: string; options: string[]; correct_index: number; explanation: string }[];
+  code_predictions?: { id: string; language: string; code: string; options: string[]; correct_index: number; explanation: string }[];
+  interview_questions?: string[];
+  explanation_challenges?: string[];
+}
+
+export interface SubtopicLessonDetail {
+  topic_slug: string;
+  topic_title: string;
+  phase_number: number;
+  phase_title: string;
+  subtopic_key: string;
+  title: string;
+  order_index: number;
+  estimated_minutes: number;
+  publication_status: 'draft' | 'published';
+  status: SubtopicStatus;
+  completed: boolean;
+  verified: boolean;
+  lesson_cells: NotebookCell[];
+  exercises: SubtopicExercise[];
+  resources: SubtopicResource[];
+  revision_data: SubtopicRevisionData;
+  annotation: string;
+}
+
+export interface StickyNote {
+  id: number;
+  topic_slug: string | null;
+  title: string;
+  content: string;
+  color: 'neon' | 'amber' | 'cyan' | 'rose' | 'slate';
+  pinned: boolean;
+  pos_x: number;
+  pos_y: number;
+}
+
+export interface CmsCoverageReport {
+  summary: {
+    phases_total: number;
+    chapters_total: number;
+    subtopics_total: number;
+    published_subtopics: number;
+    draft_subtopics: number;
+    notes_coverage_pct: number;
+    exercises_coverage_pct: number;
+    videos_coverage_pct: number;
+    docs_coverage_pct: number;
+    revision_coverage_pct: number;
+    warnings_count: number;
+  };
+  phases: {
+    phase_number: number;
+    phase_title: string;
+    subtopics_total: number;
+    notes_complete: number;
+    exercises_complete: number;
+    videos_complete: number;
+    docs_complete: number;
+    revision_complete: number;
+    chapters: {
+      slug: string;
+      title: string;
+      order_index: number;
+      is_parallel: boolean;
+      is_optional: boolean;
+      publication_status: string;
+      subtopics_total: number;
+      notes_complete: number;
+      exercises_complete: number;
+      videos_complete: number;
+      docs_complete: number;
+      revision_complete: number;
+      warnings_count: number;
+    }[];
+  }[];
+  missing_items: {
+    chapter_slug: string;
+    chapter_title: string;
+    subtopic_key: string;
+    subtopic_title: string;
+    warnings: string[];
+  }[];
 }

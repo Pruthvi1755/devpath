@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import {
   Bot,
   Code2,
+  Database,
   Flame,
   FolderGit2,
   GitBranch,
@@ -12,6 +13,7 @@ import {
 } from 'lucide-react';
 import { api, clearStoredTokens, getStoredToken } from './api/client';
 import { AssignmentsView } from './components/assignments/AssignmentsView';
+import { CmsView } from './components/cms/CmsView';
 import { DashboardView } from './components/dashboard/DashboardView';
 import { GitHubView } from './components/github/GitHubView';
 import { IdeView } from './components/ide/IdeView';
@@ -127,6 +129,7 @@ export default function App() {
     { id: 'ide', label: 'IDE', icon: <Code2 className="w-3.5 h-3.5" /> },
     { id: 'assignments', label: 'PROJECTS', icon: <FolderGit2 className="w-3.5 h-3.5" /> },
     { id: 'github', label: 'GITHUB', icon: <GitBranch className="w-3.5 h-3.5" /> },
+    { id: 'cms', label: 'CMS', icon: <Database className="w-3.5 h-3.5" /> },
   ];
 
   return (
@@ -246,6 +249,7 @@ export default function App() {
           />
         )}
         {view === 'github' && <GitHubView onProgressChanged={loadCoreData} />}
+        {view === 'cms' && <CmsView onCurriculumChanged={loadCoreData} />}
       </main>
 
       {/* Topic Learning Panel Overlay */}

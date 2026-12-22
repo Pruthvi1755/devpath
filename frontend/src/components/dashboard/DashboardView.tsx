@@ -10,6 +10,7 @@ import {
   TrendingUp,
 } from 'lucide-react';
 import type { DashboardData } from '../../types';
+import { StickyNotesBoard } from '../notes/StickyNotesBoard';
 import { Heatmap } from '../ui/Heatmap';
 
 interface DashboardViewProps {
@@ -106,6 +107,9 @@ export function DashboardView({ data, onOpenTopic, onNavigate }: DashboardViewPr
 
       {/* Activity Heatmap */}
       <Heatmap days={data.heatmap} title="LEARNING ACTIVITY HEATMAP" />
+
+      {/* Pinned Sticky Notes */}
+      <StickyNotesBoard pinnedOnly compact />
 
       {/* 3-Column Operational Panels */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">

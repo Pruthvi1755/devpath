@@ -144,18 +144,27 @@ def import_curriculum_payload(db: Session, payload: dict[str, Any], source_file:
         }
 
         if topic is None:
-            # Handle order_index collision cleanly during CMS import
+            # Handle order_index collision cleanly during upgrades/CMS imports
+            occupant = db.scalars(select(Topic).where(Topic.order_index == topic_fields["order_index"])).first()
+            if occupant is not None:
+                occupant.order_index = occupant.order_index + 10000
+                db.flush()
             topic = Topic(**topic_fields)
             db.add(topic)
             db.flush()
             chapters_created += 1
         else:
+            occupant = db.scalars(
+                select(Topic).where(
+                    Topic.order_index == topic_fields["order_index"],
+                    Topic.id != topic.id,
+                )
+            ).first()
+            if occupant is not None:
+                occupant.order_index = occupant.order_index + 10000
+                db.flush()
             for k, v in topic_fields.items():
-                if k == "order_index":
-                    # Avoid unique constraint collision if swapping order indices
-                    continue
                 setattr(topic, k, v)
-            topic.order_index = topic_fields["order_index"]
             db.flush()
             chapters_updated += 1
 

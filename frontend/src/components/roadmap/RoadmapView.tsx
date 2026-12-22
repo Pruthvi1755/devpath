@@ -76,8 +76,18 @@ function SkillTreeNode({ data }: NodeProps<Node<SkillNodeData>>) {
       </div>
 
       {/* Category & estimate */}
-      <div className="text-[10.5px] text-slate-400 mb-2.5 truncate">
-        {topic.category} · ~{topic.estimated_hours}h · +{topic.xp_reward} XP
+      <div className="flex flex-wrap items-center gap-1 text-[10px] text-slate-400 mb-2">
+        <span className="truncate">P{topic.phase_number} · ~{topic.estimated_hours}h</span>
+        {topic.is_parallel && (
+          <span className="px-1 py-0.2 bg-cyanterm/15 border border-cyanterm/60 text-cyanterm text-[9px] font-bold">
+            PARALLEL
+          </span>
+        )}
+        {topic.is_optional && (
+          <span className="px-1 py-0.2 bg-amberterm/15 border border-amberterm/60 text-amberterm text-[9px] font-bold">
+            OPTIONAL
+          </span>
+        )}
       </div>
 
       {/* Progress bar */}
@@ -91,7 +101,8 @@ function SkillTreeNode({ data }: NodeProps<Node<SkillNodeData>>) {
       {/* Progress footer */}
       <div className="flex items-center justify-between text-[10.5px] text-slate-400 tabular-nums">
         <span>
-          {topic.subtopics_done}/{topic.subtopics_total} subtopics
+          {topic.subtopics_done}/{topic.subtopics_total} subs
+          {topic.verified_subtopics > 0 && ` (${topic.verified_subtopics}✓)`}
           {topic.assignments_total > 0 && ` · ${topic.assignments_passed}/${topic.assignments_total} proj`}
         </span>
         <span className={`font-bold ${topic.status === 'completed' ? 'text-neon' : 'text-slate-200'}`}>
