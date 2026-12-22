@@ -1,0 +1,87 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: devpath-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-devpath}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-devpath}
+      POSTGRES_DB: ${POSTGRES_DB:-devpath}
+    ports:
+      - "5432:5432"
+    volumes:
+      - devpath_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-devpath} -d ${POSTGRES_DB:-devpath}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: devpath-redis
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - devpath_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  sandbox-python:
+    build:
+      context: ./sandbox
+      dockerfile: Dockerfile.python
+    image: devpath-sandbox-python:latest
+    profiles: ["sandbox-build"]
+
+  sandbox-node:
+    build:
+      context: ./sandbox
+      dockerfile: Dockerfile.node
+    image: devpath-sandbox-node:latest
+    profiles: ["sandbox-build"]
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: devpath-backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-devpath}:${POSTGRES_PASSWORD:-devpath}@postgres:5432/${POSTGRES_DB:-devpath}
+      REDIS_URL: redis://redis:6379/0
+      ALLOWED_ORIGINS: http://localhost:5173,http://localhost:3000,http://localhost:8080
+      SANDBOX_PYTHON_IMAGE: devpath-sandbox-python:latest
+      SANDBOX_NODE_IMAGE: devpath-sandbox-node:latest
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    # Note: To enable Docker-in-Docker sandbox spawning in production,
+    # prefer a dedicated sandbox-runner daemon over mounting /var/run/docker.sock directly.
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: http://localhost:8000/api/v1
+    container_name: devpath-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  devpath_pgdata:
+  devpath_redisdata:

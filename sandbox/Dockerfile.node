@@ -1,0 +1,14 @@
+# Hardened ephemeral sandbox image for JavaScript exercises
+FROM node:20-alpine
+
+RUN addgroup -g 10001 -S sandbox && \
+    adduser -u 10001 -S sandbox -G sandbox -h /home/sandbox
+
+WORKDIR /workspace
+RUN chown sandbox:sandbox /workspace
+
+USER sandbox
+ENV NODE_ENV=production \
+    HOME=/home/sandbox
+
+CMD ["node"]
